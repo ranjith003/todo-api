@@ -1,0 +1,35 @@
+### Create a Todo
+POST http://localhost:8080/api/todos
+Content-Type: application/json
+
+{
+  "title": "Learn Spring Boot1123",
+  "description": "Build the todo API project11",
+  "category": "New"
+
+}
+
+### Get all Todos
+GET http://localhost:8080/api/todos
+
+### Get Todo by ID
+GET http://localhost:8080/api/todos/1
+
+### Search Todos
+GET http://localhost:8080/api/todos/search?keyword=spring
+
+### Toggle Complete (done / not done)
+PATCH http://localhost:8080/api/todos/1/toggle
+
+### Update a Todo
+PUT http://localhost:8080/api/todos/1
+Content-Type: application/json
+
+{
+  "title": "Learn Spring Boot - Updated",
+  "description": "Updated description",
+  "completed": true
+}
+
+### Delete a Todo
+DELETE http://localhost:8080/api/todos/1
